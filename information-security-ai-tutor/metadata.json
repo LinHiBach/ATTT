@@ -1,0 +1,6 @@
+{
+  "name": "Information Security AI Tutor",
+  "description": "An interactive, modern AI-powered study companion and workspace for learning Information Security, featuring simulated labs, ciphers, and quiz generations based on course materials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
